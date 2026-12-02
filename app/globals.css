@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap");
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --jomi-bg: #f6f8f3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Hind Siliguri", "Noto Sans Bengali", sans-serif;
+  background: var(--jomi-bg);
+  color: #1f2a1a;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Bangla digits sit a touch large; keep headings tight */
+h1, h2, h3 {
+  letter-spacing: 0;
+}
+
+.card {
+  @apply rounded-2xl bg-white border border-jomi-100 shadow-sm;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2.5 font-medium transition;
+}
+.btn-primary {
+  @apply btn bg-jomi-600 text-white hover:bg-jomi-700;
+}
+.btn-ghost {
+  @apply btn bg-jomi-50 text-jomi-800 hover:bg-jomi-100;
+}
+
+/* Leaflet plot labels */
+.dag-label {
+  background: transparent;
+  border: none;
+}
+.dag-label span {
+  display: inline-block;
+  font-weight: 600;
+  font-size: 11px;
+  color: #243d1e;
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 6px;
+  padding: 0 4px;
+  white-space: nowrap;
+}
+.seq-badge {
+  background: transparent;
+  border: none;
+}
+.seq-badge span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: #325b27;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  border: 2px solid #fff;
+}
