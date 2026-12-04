@@ -27,7 +27,7 @@ const config: Config = {
         danger: "#c2410c",
       },
       fontFamily: {
-        bangla: ['"Hind Siliguri"', '"Noto Sans Bengali"', "sans-serif"],
+        bangla: ['"Hind Siliguri"', '"Noto Sans Bengali"', '"Nirmala UI"', '"Shonar Bangla"', '"Vrinda"', '"Kohinoor Bangla"', '"Bangla MN"', "sans-serif"],
       },
     },
   },
