@@ -1,15 +1,11 @@
 @import "leaflet/dist/leaflet.css";
 
-/* Self-hosted Hind Siliguri (bundled in /public/fonts) so Bangla always renders — even offline,
-   and never depends on Google Fonts loading. Bengali digits (০-৯) live in U+0980-09FF. */
-@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/hind-400-bn.woff2') format('woff2');unicode-range:U+0980-09FF,U+200C-200D,U+0964-0965;}
-@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/hind-400-lt.woff2') format('woff2');unicode-range:U+0000-024F,U+2000-206F,U+2190-21FF,U+2212,U+25CC;}
-@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/hind-500-bn.woff2') format('woff2');unicode-range:U+0980-09FF,U+200C-200D,U+0964-0965;}
-@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/hind-500-lt.woff2') format('woff2');unicode-range:U+0000-024F,U+2000-206F,U+2190-21FF,U+2212,U+25CC;}
-@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/hind-600-bn.woff2') format('woff2');unicode-range:U+0980-09FF,U+200C-200D,U+0964-0965;}
-@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/hind-600-lt.woff2') format('woff2');unicode-range:U+0000-024F,U+2000-206F,U+2190-21FF,U+2212,U+25CC;}
-@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/hind-700-bn.woff2') format('woff2');unicode-range:U+0980-09FF,U+200C-200D,U+0964-0965;}
-@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/hind-700-lt.woff2') format('woff2');unicode-range:U+0000-024F,U+2000-206F,U+2190-21FF,U+2212,U+25CC;}
+/* Self-hosted Noto Sans Bengali (variable, bundled in /public/fonts) so Bangla always renders —
+   even offline, never depends on Google Fonts loading. Noto's Bengali digit ১ is solid and
+   legible at small sizes (Hind Siliguri's ১ is a thin hook that looked dropped on some screens).
+   One variable file covers weights 400–700. Bengali digits (০-৯) live in U+0980-09FF. */
+@font-face{font-family:'Noto Sans Bengali';font-style:normal;font-weight:400 700;font-display:swap;src:url('/fonts/noto-bn.woff2') format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC;}
+@font-face{font-family:'Noto Sans Bengali';font-style:normal;font-weight:400 700;font-display:swap;src:url('/fonts/noto-lt.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2190,U+2193,U+2212,U+20AC,U+2122;}
 
 @tailwind base;
 @tailwind components;
@@ -24,7 +20,7 @@ html {
 }
 
 body {
-  font-family: "Hind Siliguri", "Noto Sans Bengali", "Nirmala UI", "Shonar Bangla", "Vrinda", "Kohinoor Bangla", "Bangla MN", sans-serif;
+  font-family: "Noto Sans Bengali", "Nirmala UI", "Shonar Bangla", "Vrinda", "Kohinoor Bangla", "Bangla MN", "Hind Siliguri", sans-serif;
   background: var(--jomi-bg);
   color: #1f2a1a;
   -webkit-font-smoothing: antialiased;

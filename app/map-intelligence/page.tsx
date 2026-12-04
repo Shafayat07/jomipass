@@ -128,7 +128,7 @@ function RawMap() {
           <polygon key={s.dag} points={s.pts} fill="none" stroke="#6b5836" strokeWidth="1.1" strokeDasharray="4 2" filter="url(#rough)" />
         ))}
         {SHAPES.map((s) => (
-          <text key={s.dag} x={s.cx} y={s.cy} fontSize="9" fill="#5a4a2c" textAnchor="middle" fontFamily="Hind Siliguri">
+          <text key={s.dag} x={s.cx} y={s.cy} fontSize="9" fill="#5a4a2c" textAnchor="middle" fontFamily="Noto Sans Bengali">
             {toBn(s.dag)}
           </text>
         ))}
@@ -146,7 +146,7 @@ function ExtractedMap() {
         <polygon key={s.dag} points={s.pts} fill={s.gateway ? "#e8a317" : colors[i]} stroke="#325b27" strokeWidth="1.3" fillOpacity="0.85" />
       ))}
       {SHAPES.map((s) => (
-        <text key={s.dag} x={s.cx} y={s.cy} fontSize="9" fill="#243d1e" textAnchor="middle" fontFamily="Hind Siliguri" fontWeight="600">
+        <text key={s.dag} x={s.cx} y={s.cy} fontSize="9" fill="#243d1e" textAnchor="middle" fontFamily="Noto Sans Bengali" fontWeight="600">
           দাগ {toBn(s.dag)}
         </text>
       ))}
@@ -164,12 +164,12 @@ function NetworkMap() {
       {SHAPES.map((s) => (
         <g key={s.dag}>
           <circle cx={s.cx} cy={s.cy} r={s.gateway ? 9 : 6} fill={s.gateway ? "#e8a317" : "#9fc98c"} stroke="#fff" strokeWidth="1" />
-          <text x={s.cx} y={s.cy - 11} fontSize="8" fill="#d7e2a6" textAnchor="middle" fontFamily="Hind Siliguri">
+          <text x={s.cx} y={s.cy - 11} fontSize="8" fill="#d7e2a6" textAnchor="middle" fontFamily="Noto Sans Bengali">
             {toBn(s.dag)}
           </text>
         </g>
       ))}
-      <text x="128" y="206" fontSize="9" fill="#e8a317" textAnchor="middle" fontFamily="Hind Siliguri">
+      <text x="128" y="206" fontSize="9" fill="#e8a317" textAnchor="middle" fontFamily="Noto Sans Bengali">
         গেটওয়ে দাগ ১০৫ — ৪টি জমি খোলে
       </text>
     </svg>

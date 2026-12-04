@@ -25,7 +25,7 @@ This is the **static frontend mockup + documentation** for Round 1 only. Per the
 **Gateway Plot Access Value:** `AV_i = Σ_{j ∈ R_i} B_j` — the economic benefit unlocked by harvesting/crossing plot *i*, recalculated after every operation, never double-counted.
 
 ## Language
-The app UI is **100% Bangla** (Hind Siliguri / Noto Sans Bengali), Bangla numerals (০–৯), ৳ amounts, Bangla dates. Only the logo word "JomiPass", code identifiers, this README and `/docs` are in Latin script. A **language audit** is run before any page ships — see `docs/TIMELINE.md` §1.
+The app UI is **100% Bangla** (Noto Sans Bengali, self-hosted), Bangla numerals (০–৯), ৳ amounts, Bangla dates. Only the logo word "JomiPass", code identifiers, this README and `/docs` are in Latin script. A **language audit** is run before any page ships — see `docs/TIMELINE.md` §1.
 
 ## Pages
 `/` landing · `/map-intelligence` 3-stage pipeline visual · `/twin-map` digital twin (hero) · `/sequence` harvest order + emergency mode · `/permission` FairShare · `/benchmark` 5-algorithm comparison · `/dashboard` operator dashboard + pricing.
