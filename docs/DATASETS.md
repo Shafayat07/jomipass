@@ -1,4 +1,4 @@
-# JomiPass 2.0 — Data Strategy
+# JomiPass — Data Strategy
 **Round 1: TEXT plan only (no data code before 11 Dec 12:00 PM). Datasets are generated/collected in the build phase.**
 
 ## Why we need no large training dataset (say this proudly)

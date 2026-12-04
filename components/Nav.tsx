@@ -21,7 +21,7 @@ export default function Nav() {
         <Link href="/" className="flex items-center gap-2">
           <span className="grid h-8 w-8 place-items-center rounded-lg bg-jomi-600 text-white font-bold">জ</span>
           <span className="text-lg font-bold text-jomi-800">
-            JomiPass <span className="text-sm font-medium text-jomi-500">২.০</span>
+            JomiPass
           </span>
         </Link>
         <nav className="flex flex-1 flex-wrap items-center gap-1 text-sm">

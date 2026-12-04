@@ -1,4 +1,4 @@
-# JomiPass 2.0 — Market Research
+# JomiPass — Market Research
 **Round 1 evidence for the 25% "Market Research & Target Audience" criterion.**
 
 > All market sizes are **estimates with a stated method** — never invented figures (Rulebook honesty rule).

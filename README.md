@@ -1,4 +1,4 @@
-# JomiPass 2.0 — Mouza Intelligence for Cooperative Agriculture
+# JomiPass — Mouza Intelligence for Cooperative Agriculture
 
 > **Aethermind 2026** — National Innovation Challenge by BRAC University Computer Club (BUCC).
 > Category **2.1 Agriculture (Agro/Agritech)** · Primary **SDG Target 2.3** (secondary 2.4, 13.1).

@@ -1,4 +1,4 @@
-# JomiPass 2.0 — Architecture
+# JomiPass — Architecture
 **Round 1: design/diagram only (TEXT). No functional backend/CV/graph code before 11 Dec 12:00 PM.**
 
 ## System flow

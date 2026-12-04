@@ -1,4 +1,4 @@
-# JomiPass 2.0 — Pitch Deck Outline (7 slides)
+# JomiPass — Pitch Deck Outline (7 slides)
 **Round 1 Lean Canvas / Pitch Deck · export to PDF → Google Drive ("Anyone with the link can view")**
 
 > Keep to 7 slides (Rulebook 3.2). Optimise for the Round 1 rubric: Problem 30 · Market 25 · Business 20 · Tech+Mockup 15 · SDG 10.

@@ -1,4 +1,4 @@
-# JomiPass 2.0 — Video Pitch Script (exactly 3:00)
+# JomiPass — Video Pitch Script (exactly 3:00)
 **Public/unlisted YouTube · follows the Rulebook 3.3 time plan · 4 speakers**
 
 > Rulebook 3.3 segments: **0:00–0:30 Introduction** · **0:30–2:25 How It Works & Tech** · **2:25–2:45 UN Goal (SDG)** · **2:45–3:00 Future Plan.**
